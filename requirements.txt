@@ -1,0 +1,17 @@
+# ---------------------------------------------------------------------------
+# Curated dependencies for the enhanced Insurance Fraud Detection System.
+# (Replaces the previous full pip-freeze; install with:  pip install -r requirements.txt)
+# ---------------------------------------------------------------------------
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+joblib==1.5.3
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+xgboost==3.3.0
+lightgbm==4.6.0
+shap==0.52.0
+optuna==4.9.0
+matplotlib==3.9.4
+openpyxl==3.1.5
+streamlit==1.50.0
